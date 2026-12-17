@@ -1,0 +1,71 @@
+{
+  "name": "apv-hardware-shop-management-frontend",
+  "version": "1.0.0",
+  "description": "HSM — Hardware Shop Management System Frontend & Desktop Shell",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c cyan,green \"cd ../backend && mvnw.cmd spring-boot:run\" \"vite\"",
+    "dev:electron": "concurrently -k -n api,web,app -c cyan,green,yellow \"cd ../backend && mvnw.cmd spring-boot:run\" \"vite\" \"electron . --dev-url=http://localhost:5173\"",
+    "dev:backend": "cd ../backend && mvnw.cmd spring-boot:run",
+    "dev:client": "vite",
+    "build": "vite build",
+    "build:backend": "cd ../backend && mvnw.cmd -DskipTests package",
+    "electron:start": "electron .",
+    "electron:build": "npm run build && npm run build:backend && electron-builder --win",
+    "start": "electron .",
+    "test:backend": "cd ../backend && mvnw.cmd test",
+    "typecheck": "tsc --noEmit"
+  },
+  "build": {
+    "appId": "com.apv.hsm",
+    "productName": "HSM",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "../backend/target/hsm-backend.jar",
+        "to": "backend/hsm-backend.jar"
+      }
+    ],
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Hardware Shop Management System"
+    }
+  },
+  "dependencies": {
+    "jspdf": "^4.2.1",
+    "lucide-react": "^0.475.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^45.0.0",
+    "electron-builder": "^26.18.0",
+    "tailwindcss": "^4.0.9",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}

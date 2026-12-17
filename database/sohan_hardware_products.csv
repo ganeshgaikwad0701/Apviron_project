@@ -1,0 +1,7 @@
+sku,name,category,brand,unit,taxRate,purchaseCost,salePrice,reorderLevel,openingStock,barcode
+SH-CSV-001,Astral CPVC Brass Tee 1x1/2 Inch,Pipe Fittings & Valves,Astral,pcs,18,145,210,12,35,890101008001
+SH-CSV-002,Taparia Heavy Pipe Wrench 14 Inch,Hand Tools,Taparia,pcs,18,460,650,5,14,890101008002
+SH-CSV-003,Polycab 2-Core Flexible Cable 1.0 sq.mm,Electrical & Wiring,Polycab,m,18,22,34,60,180,890101008003
+SH-CSV-004,Godrej Night Latch Deadbolt Lock,Locks & Door Hardware,Godrej,pcs,18,980,1380,4,10,890101008004
+SH-CSV-005,Asian Paints Metal Red Oxide Primer 1L,Paints & Adhesives,Asian Paints,L,28,240,340,8,20,890101008005
+SH-CSV-006,Kevlar Reinforced Cut Resistant Gloves,Safety & PPE,,pcs,12,85,140,15,40,890101008006

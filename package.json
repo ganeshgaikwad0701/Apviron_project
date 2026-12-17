@@ -1,0 +1,19 @@
+{
+  "name": "apv-hardware-shop-management",
+  "version": "1.0.0",
+  "description": "HSM — Hardware Shop Management System (Root Script Forwarder)",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "dev:electron": "npm --prefix frontend run dev:electron",
+    "dev:backend": "npm --prefix frontend run dev:backend",
+    "dev:client": "npm --prefix frontend run dev:client",
+    "build": "npm --prefix frontend run build",
+    "build:backend": "npm --prefix frontend run build:backend",
+    "electron:start": "npm --prefix frontend run electron:start",
+    "electron:build": "npm --prefix frontend run electron:build",
+    "start": "npm --prefix frontend run start",
+    "test:backend": "npm --prefix frontend run test:backend",
+    "typecheck": "npm --prefix frontend run typecheck"
+  }
+}

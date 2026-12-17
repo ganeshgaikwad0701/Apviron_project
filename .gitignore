@@ -1,0 +1,32 @@
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+frontend/release/
+
+# Root dependencies
+node_modules/
+
+# Backend build
+backend/target/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Do not upload environment and application configuration
+.env.example
+backend/src/main/resources/application.properties
